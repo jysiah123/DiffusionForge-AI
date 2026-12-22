@@ -1,0 +1,22 @@
+{
+  "circle": {
+    "chamfer": 0.0118,
+    "gaussian_baseline": 0.3232,
+    "improvement_x": 27.4
+  },
+  "star": {
+    "chamfer": 0.0264,
+    "gaussian_baseline": 0.3149,
+    "improvement_x": 11.9
+  },
+  "heart": {
+    "chamfer": 0.0164,
+    "gaussian_baseline": 0.3103,
+    "improvement_x": 18.9
+  },
+  "spiral": {
+    "chamfer": 0.0259,
+    "gaussian_baseline": 0.3717,
+    "improvement_x": 14.3
+  }
+}

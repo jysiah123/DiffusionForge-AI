@@ -1,0 +1,11 @@
+{
+  "folders": [{ "path": "." }],
+  "settings": {
+    "python.defaultInterpreterPath": "python3",
+    "editor.tabSize": 4,
+    "files.trimTrailingWhitespace": true
+  },
+  "extensions": {
+    "recommendations": ["ms-python.python"]
+  }
+}
